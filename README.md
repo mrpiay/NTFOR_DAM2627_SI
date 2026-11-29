@@ -6,6 +6,7 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 
 | Fecha | Qué cambia |
 |---|---|
+| 30 nov | Banco de preguntas de práctica, en el mismo formato que el examen: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
 | 29 nov | Repaso de numeración de la UD1, que entra en el examen final (F): el complemento a 2, la XOR como inversor controlado y la memoria que se direcciona con n bits ([repaso-julia/apuntes/repaso-numeracion.md](repaso-julia/apuntes/repaso-numeracion.md)) |
 | 29 nov | El simulacro del examen parcial (P1) tiene preguntas nuevas de Windows en una máquina virtual, del mini servidor web y de documentar una instalación ([programacion/simulacro-P1-SI.md](programacion/simulacro-P1-SI.md)) |
 | 27 nov | Mini servidor web en la máquina virtual con Ubuntu, abierto desde el navegador de Windows, con los adaptadores NAT y solo-anfitrión ([2026_11_23-27/actividades/servidor-web-ubuntu.md](2026_11_23-27/actividades/servidor-web-ubuntu.md)) |
@@ -15,7 +16,6 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 | 19 nov | Ampliación de la UD1: las tarjetas de red con una máquina virtual, qué MAC e IP muestran `ipconfig`, VirtualBox y Ubuntu ([apuntes](2026_11_16-20/apuntes/ampliacion-red-maquina-virtual.md)) |
 | 17 nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
 | 17 nov | Soluciones de los cuestionarios C1 y C2 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones) y [2026_11_09-13/soluciones](2026_11_09-13/soluciones)) |
-| 16 nov | Los **cuestionarios (C)** son requisito de la **autoevaluación (R)**: sin todos los cuestionarios entregados, la autoevaluación (R) es un 0 |
 
 ## Fechas importantes
 
