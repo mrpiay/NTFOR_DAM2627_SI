@@ -3,15 +3,15 @@
 - **Duración:** 1 hora y 30 minutos.
 - **Verdadero o falso** (1 punto): se marca V o F. Cada acierto suma 1 punto, cada error resta 0,5 y una pregunta en blanco vale 0. Los errores solo restan dentro de esta parte, que nunca baja de 0: no quitan puntos de unir pares. Conviene contestar aunque haya dudas: compensa en cuanto se acierta más de una de cada tres veces.
 - **Unir pares** (1 punto): cada elemento de la izquierda va con uno de la derecha. La derecha tiene una opción de más, que no va con ninguno. Cada pareja bien unida vale 0,25, y las mal unidas no restan.
-- En total, 27 preguntas y 27 puntos; la nota, de 0 a 10, es proporcional: puntos obtenidos × 10 / 27.
-- **Preguntas adicionales:** al final hay 11 preguntas optativas, con las mismas reglas, para sustituir preguntas del examen que no se sepan. Sus puntos se suman a los demás, pero la nota no pasa de 27 puntos, es decir, de un 10.
+- En total, 34 preguntas y 34 puntos; la nota, de 0 a 10, es proporcional: puntos obtenidos × 10 / 34.
+- **Preguntas adicionales:** al final hay 11 preguntas optativas, con las mismas reglas, para sustituir preguntas del examen que no se sepan. Sus puntos se suman a los demás, pero la nota no pasa de 34 puntos, es decir, de un 10.
 - Debajo de cada pregunta, la respuesta correcta marcada y su porqué.
 
 ---
 
 ## UD1 · Sistemas informáticos. Hardware y software
 
-### Componentes, memorias, sistemas de numeración y seguridad
+### Componentes, memorias y seguridad
 
 **1.** Une cada parte del equipo con lo que hace.
 
@@ -191,37 +191,89 @@
 
 *Por qué:* `update` solo descarga la lista; `upgrade` es la que actualiza. Las dos necesitan `sudo` porque instalar y actualizar cambia el sistema.
 
+**25.** La máquina virtual con Ubuntu tiene dos adaptadores de red: el 1 en NAT y el 2 en solo-anfitrión (*host-only*). Así, Ubuntu sale a Internet y Windows llega a Ubuntu.
+
+**V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
+
+*Por qué:* Cada adaptador da una cosa: el de **NAT**, la salida a Internet, y el de **solo-anfitrión**, la red interna entre Windows y la máquina. Con NAT solo, Windows no llega a Ubuntu; con solo-anfitrión solo, Ubuntu no sale a Internet.
+
+**26.** En la máquina virtual con Ubuntu funciona un servidor web con `python3 -m http.server 8000`. Desde el navegador de Windows, `http://192.168.56.101` es lo mismo que `http://192.168.56.101:8000`.
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
+
+*Por qué:* La **IP** dice a qué máquina se llega y el **puerto**, a qué programa de esa máquina. Si no se escribe el puerto, el navegador usa el **80**, el estándar de HTTP: `http://192.168.56.101` es lo mismo que `http://192.168.56.101:80`, y el servidor está en el 8000.
+
+**27.** Con un usuario normal, `python3 -m http.server 80` falla con `Permission denied`, porque en Linux los puertos por debajo de 1024 solo los puede abrir `root`.
+
+**V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
+
+*Por qué:* Los puertos por debajo de **1024** están reservados. Con `sudo python3 -m http.server 80` sí funciona. Para pruebas y desarrollo se usan puertos altos, como el 8000 o el 8080, que no necesitan permisos especiales.
+
 ### Instalar y actualizar sistemas libres y propietarios
 
-**25.** Windows 11 pide un TPM 2.0, y con `tpm.msc` se comprueba si está listo para usarse.
+**28.** Windows 11 pide un TPM 2.0, y con `tpm.msc` se comprueba si está listo para usarse.
 
 **V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
 
 *Por qué:* El **TPM** es un chip de la placa base que guarda claves de cifrado y ayuda a comprobar que el equipo arranca sin manipulaciones.
 
-**26.** Un equipo tiene un procesador compatible con Windows 11 de cuatro núcleos a 2,5 GHz, 8 GB de RAM, un SSD de 256 GB y firmware UEFI con arranque seguro, pero no tiene TPM. Puede instalar Windows 11.
+**29.** Un equipo tiene un procesador compatible con Windows 11 de cuatro núcleos a 2,5 GHz, 8 GB de RAM, un SSD de 256 GB y firmware UEFI con arranque seguro, pero no tiene TPM. Puede instalar Windows 11.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
 *Por qué:* Cumple el procesador, la memoria, el disco y UEFI con arranque seguro, pero le falta el **TPM 2.0**.
 
-**27.** La partición EFI que crea Windows 11 tiene las herramientas para reparar Windows.
+**30.** La partición EFI que crea Windows 11 tiene las herramientas para reparar Windows.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
 *Por qué:* La **EFI** guarda los programas de arranque. Las herramientas para reparar Windows están en la partición de **recuperación**.
 
+**31.** Las Guest Additions de VirtualBox se instalan en el sistema anfitrión, para que la pantalla de la máquina virtual se adapte a la ventana.
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
+
+*Por qué:* Las **Guest Additions** se instalan **en el sistema invitado**, el de la máquina virtual, para integrarlo con el anfitrión: la pantalla se adapta a la ventana, el ratón entra y sale sin la tecla anfitrión, se comparten carpetas y portapapeles y se sincroniza la hora.
+
+**32.** La partición EFI que crea Windows 11 está en FAT32, porque el firmware UEFI solo sabe leer FAT.
+
+**V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
+
+*Por qué:* `C:` y la partición de recuperación son **NTFS**, pero la **EFI**, la de los programas de arranque, es **FAT32**: la tiene que leer el firmware UEFI antes de que arranque Windows.
+
+**33.** Une cada orden de `diskpart` con lo que hace.
+
+| | Orden | | Qué hace |
+|---|---|---|---|
+| 1 | `list disk` | a | Lista los volúmenes, con su letra, sistema de archivos y tamaño |
+| 2 | `select disk 0` | b | Lista los discos; un `*` en la columna Gpt indica que el disco es GPT |
+| 3 | `list partition` | c | Muestra el modo de arranque, UEFI o Heredado (BIOS) |
+| 4 | `list volume` | d | Selecciona el disco 0 |
+| | | e | Lista las particiones del disco seleccionado |
+
+1 → **b** &nbsp;&nbsp;&nbsp; 2 → **d** &nbsp;&nbsp;&nbsp; 3 → **e** &nbsp;&nbsp;&nbsp; 4 → **a**
+
+*Por qué:* `list partition` lista las del disco elegido antes con `select disk`. La c no es de `diskpart`: el modo de arranque se ve en **Información del sistema** (`msinfo32`) → **Resumen del sistema** → **Modo de BIOS**.
+
+### Documentar los procesos
+
+**34.** El documento de una instalación se escribe al terminarla, de memoria, cuando ya se sabe cómo ha quedado todo.
+
+**V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
+
+*Por qué:* Se escribe **mientras se instala**: los detalles, como un mensaje de error o un valor, se olvidan enseguida. Recoge el equipo y su configuración, lo que se eligió en cada paso y su porqué, las incidencias y cómo se resolvieron, las comprobaciones hechas y las particiones creadas.
+
 ## Preguntas adicionales
 
 Optativas, con las mismas reglas, para sustituir preguntas del examen que no se sepan.
 
-**28.** WSL ejecuta un Linux dentro de Windows sin crear un ordenador virtual completo, con su firmware, su disco y su arranque, como hace VirtualBox.
+**35.** WSL ejecuta un Linux dentro de Windows sin crear un ordenador virtual completo, con su firmware, su disco y su arranque, como hace VirtualBox.
 
 **V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
 
 *Por qué:* **WSL** (*Windows Subsystem for Linux*) ejecuta un Linux de verdad dentro de Windows, sin máquina virtual aparte ni arranque dual. Con VirtualBox se crea un ordenador virtual completo y en él se instala el sistema.
 
-**29.** Al ejecutar estas órdenes, la última muestra las frutas en el orden en que se escribieron: pera, manzana y kiwi.
+**36.** Al ejecutar estas órdenes, la última muestra las frutas en el orden en que se escribieron: pera, manzana y kiwi.
 
 ```bash
 echo "pera" > frutas.txt
@@ -234,43 +286,43 @@ cat frutas.txt | sort
 
 *Por qué:* El `|` es una **tubería**: pasa lo que sale de `cat` (el contenido del archivo) como entrada de `sort`, que ordena las líneas. Sale `kiwi`, `manzana` y `pera`, cada una en una línea.
 
-**30.** En VirtualBox, la máquina virtual se comunica con Windows en el modo de red NAT, a través del adaptador *VirtualBox Host-Only*.
+**37.** En VirtualBox, la máquina virtual se comunica con Windows en el modo de red NAT, a través del adaptador *VirtualBox Host-Only*.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
 *Por qué:* Ese es el modo **Host-only**. En **NAT**, la máquina tiene Internet: un router virtual de VirtualBox la saca a Internet por la tarjeta real de Windows.
 
-**31.** Con firmware UEFI se usa la tabla de particiones GPT, y con BIOS, MBR.
+**38.** Con firmware UEFI se usa la tabla de particiones GPT, y con BIOS, MBR.
 
 **V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
 
 *Por qué:* Cada firmware va con su tabla: BIOS con **MBR** y UEFI con **GPT**.
 
-**32.** Un archivo de 6 GB se puede guardar en un pendrive formateado en FAT32.
+**39.** Un archivo de 6 GB se puede guardar en un pendrive formateado en FAT32.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
 *Por qué:* En FAT32, un archivo puede ocupar como máximo **4 GB**. NTFS no tiene ese límite y, además, permite poner permisos a archivos y carpetas.
 
-**33.** Un procesador tiene 8 núcleos y 16 procesadores lógicos: cada núcleo lleva 2 hilos.
+**40.** Un procesador tiene 8 núcleos y 16 procesadores lógicos: cada núcleo lleva 2 hilos.
 
 **V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
 
 *Por qué:* Un **procesador lógico** es cada unidad de procesamiento que el sistema operativo reconoce y puede usar para ejecutar hilos. Con 2 hilos por núcleo, reconoce 8 × 2 = 16.
 
-**34.** Una distribución de Linux es el kernel Linux solo, sin programas ni gestor de paquetes.
+**41.** Una distribución de Linux es el kernel Linux solo, sin programas ni gestor de paquetes.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
 *Por qué:* Una **distribución** es un sistema operativo basado en el kernel Linux que incluye programas, herramientas, un sistema de gestión de paquetes y, normalmente, un entorno de escritorio: Debian, Ubuntu, Linux Mint, Fedora, Arch, Manjaro, Kali o Parrot.
 
-**35.** Una empresa quiere cifrar los discos de sus portátiles con BitLocker. Le sirve Windows 11 Home.
+**42.** Una empresa quiere cifrar los discos de sus portátiles con BitLocker. Le sirve Windows 11 Home.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
 *Por qué:* Home no tiene BitLocker. Le sirve **Pro** (o Enterprise, si es una empresa mediana o grande).
 
-**36.** Una máquina virtual con Ubuntu tiene la IP `10.0.2.15` en NAT, y `192.168.56.101` en Host-only. Une cada `ping` con lo que pasa.
+**43.** Una máquina virtual con Ubuntu tiene la IP `10.0.2.15` en NAT, y `192.168.56.101` en Host-only. Une cada `ping` con lo que pasa.
 
 | | `ping` | | Qué pasa |
 |---|---|---|---|
@@ -284,13 +336,13 @@ cat frutas.txt | sort
 
 *Por qué:* En **NAT**, el otro extremo es un router virtual de VirtualBox (`10.0.2.2`), que saca la máquina a Internet, pero Windows no está en esa red. En **Host-only**, el otro extremo es el adaptador *VirtualBox Host-Only* de Windows (`192.168.56.1`): Windows y la máquina se ven, pero no hay salida a Internet. La e es falsa: ese adaptador sale siempre en `ipconfig`, pero con la máquina en NAT no hay nadie al otro extremo.
 
-**37.** Con la máquina en Host-only, `ping -c 4 192.168.56.1` desde Ubuntu no responde. Eso quiere decir que Ubuntu y Windows no están conectados.
+**44.** Con la máquina en Host-only, `ping -c 4 192.168.56.1` desde Ubuntu no responde. Eso quiere decir que Ubuntu y Windows no están conectados.
 
 **V** ☐ &nbsp;&nbsp;&nbsp; **F** ☒
 
 *Por qué:* La conexión existe: desde Windows, `ping 192.168.56.101` sí responde. Lo normal es que el **cortafuegos de Windows** no conteste a los `ping` que le llegan, porque suele tratar el adaptador Host-Only como una red pública.
 
-**38.** Con la máquina en NAT, `ping -c 4 10.0.2.2` desde Ubuntu responde.
+**45.** Con la máquina en NAT, `ping -c 4 10.0.2.2` desde Ubuntu responde.
 
 **V** ☒ &nbsp;&nbsp;&nbsp; **F** ☐
 
