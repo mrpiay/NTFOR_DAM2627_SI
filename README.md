@@ -6,6 +6,7 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 
 | Fecha | Qué cambia |
 |---|---|
+| 29 nov | Repaso de numeración de la UD1, que entra en el examen final (F): el complemento a 2, la XOR como inversor controlado y la memoria que se direcciona con n bits ([repaso-julia/apuntes/repaso-numeracion.md](repaso-julia/apuntes/repaso-numeracion.md)) |
 | 29 nov | El simulacro del examen parcial (P1) tiene preguntas nuevas de Windows en una máquina virtual, del mini servidor web y de documentar una instalación ([programacion/simulacro-P1-SI.md](programacion/simulacro-P1-SI.md)) |
 | 27 nov | Mini servidor web en la máquina virtual con Ubuntu, abierto desde el navegador de Windows, con los adaptadores NAT y solo-anfitrión ([2026_11_23-27/actividades/servidor-web-ubuntu.md](2026_11_23-27/actividades/servidor-web-ubuntu.md)) |
 | 27 nov | Los exámenes escritos (P y F) son de **verdadero o falso** (cada acierto suma 1, cada error resta 0,5 y en blanco vale 0; esa parte nunca baja de 0) y de **unir pares** (0,25 por pareja bien unida, sin restar), de 1 punto cada pregunta ([programacion/1a-evaluacion.md](programacion/1a-evaluacion.md#rúbricas)). El simulacro del P1, ya en ese formato ([programacion/simulacro-P1-SI.md](programacion/simulacro-P1-SI.md)) |
@@ -15,7 +16,6 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 | 17 nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
 | 17 nov | Soluciones de los cuestionarios C1 y C2 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones) y [2026_11_09-13/soluciones](2026_11_09-13/soluciones)) |
 | 16 nov | Los **cuestionarios (C)** son requisito de la **autoevaluación (R)**: sin todos los cuestionarios entregados, la autoevaluación (R) es un 0 |
-| 16 nov | La **autoevaluación (R)**, el 10 % de la nota, pasa a ser una sola, la semana del examen final: una [plantilla](programacion/autoevaluacion-1a.xlsx) en Teams con el nivel y el tipo de fallo de cada tema, los hábitos de estudio y una reflexión sobre qué hacer para mejorar. Sustituye a la revisión de cada cuestionario y examen ([cómo se califica](programacion/1a-evaluacion.md#rúbricas)) |
 
 ## Fechas importantes
 
