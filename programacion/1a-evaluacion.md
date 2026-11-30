@@ -168,7 +168,7 @@ La autoevaluación (R) se hace una sola vez, la semana del examen final, con la 
 | [9–13 nov](../2026_11_09-13)<br>[apuntes](../2026_11_09-13/apuntes) · [actividades](../2026_11_09-13/actividades) | UD1 · Puesta en marcha: el arranque de una máquina virtual<br>UD2 · Funciones, tipos, arquitectura y licencias de los sistemas operativos<br>UD2 · Planificar, virtualizar, actualizar y recuperar: VirtualBox, instantáneas y GRUB<br>UD2 · Instalar un sistema libre: Ubuntu Server en una máquina virtual | A2 (5 %), C2 | — |
 | [16–20 nov](../2026_11_16-20)<br>[apuntes](../2026_11_16-20/apuntes) · [actividades](../2026_11_16-20/actividades) | UD1 · Componentes, memorias y seguridad, en el propio equipo<br>UD1 · Periféricos: el móvil, en Windows y en Linux | A3 (5 %), C3 | — |
 | [23–27 nov](../2026_11_23-27)<br>[apuntes](../2026_11_23-27/apuntes) · [actividades](../2026_11_23-27/actividades) | UD2 · Instalar un sistema propietario: Windows en una máquina virtual (mar 24)<br>UD2 · Documentar la instalación de Windows<br>Repaso de toda la evaluación (jue 26 y vie 27) | A4 (5 %), C4 | — |
-| 30 nov–4 dic | Repaso (mar 1 y jue 3) | — | **P1** (40 %), vie 4 dic |
+| [30 nov–4 dic](../2026_11_30-12_04)<br>[actividades](../2026_11_30-12_04/actividades) | Repaso (mar 1 y jue 3) | — | **P1** (40 %), vie 4 dic |
 | 7–11 dic | Repaso (jue 10) | R (10 %) | **F** (30 %), vie 11 dic |
 | 14–18 dic | UD3 · Linux | Cierre de la 1ª evaluación · jue 17 | — |
 

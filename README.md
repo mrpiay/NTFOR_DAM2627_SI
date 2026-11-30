@@ -6,6 +6,7 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 
 | Fecha | Qué cambia |
 |---|---|
+| 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el simulacro y el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
 | 30 nov | Banco de preguntas de práctica, en el mismo formato que el examen: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
 | 29 nov | Repaso de numeración de la UD1, que entra en el examen final (F): el complemento a 2, la XOR como inversor controlado y la memoria que se direcciona con n bits ([repaso-julia/apuntes/repaso-numeracion.md](repaso-julia/apuntes/repaso-numeracion.md)) |
 | 29 nov | El simulacro del examen parcial (P1) tiene preguntas nuevas de Windows en una máquina virtual, del mini servidor web y de documentar una instalación ([programacion/simulacro-P1-SI.md](programacion/simulacro-P1-SI.md)) |
@@ -15,7 +16,6 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 | 23 nov | Soluciones del cuestionario C3 ([2026_11_16-20/soluciones](2026_11_16-20/soluciones)) |
 | 19 nov | Ampliación de la UD1: las tarjetas de red con una máquina virtual, qué MAC e IP muestran `ipconfig`, VirtualBox y Ubuntu ([apuntes](2026_11_16-20/apuntes/ampliacion-red-maquina-virtual.md)) |
 | 17 nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
-| 17 nov | Soluciones de los cuestionarios C1 y C2 ([2026_11_02-06/soluciones](2026_11_02-06/soluciones) y [2026_11_09-13/soluciones](2026_11_09-13/soluciones)) |
 
 ## Fechas importantes
 
@@ -54,6 +54,7 @@ Junto a cada archivo, GitHub muestra cuándo cambió por última vez y qué se c
 | Del 9 al 13 de noviembre | [actividades](2026_11_09-13/actividades) | [apuntes](2026_11_09-13/apuntes) | [cuestionario](2026_11_09-13/cuestionario.md) | [soluciones](2026_11_09-13/soluciones) |
 | Del 16 al 20 de noviembre | [actividades](2026_11_16-20/actividades) | [apuntes](2026_11_16-20/apuntes) | [cuestionario](2026_11_16-20/cuestionario.md) | [soluciones](2026_11_16-20/soluciones) |
 | Del 23 al 27 de noviembre | [actividades](2026_11_23-27/actividades) | [apuntes](2026_11_23-27/apuntes) | [cuestionario](2026_11_23-27/cuestionario.md) | [soluciones](2026_11_23-27/soluciones) |
+| Del 30 de noviembre al 4 de diciembre | [actividades](2026_11_30-12_04/actividades) | — | — | — |
 
 ## Cómo usar los materiales
 
