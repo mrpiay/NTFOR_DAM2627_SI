@@ -6,6 +6,7 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 
 | Fecha | Qué cambia |
 |---|---|
+| 1 dic | Soluciones del cuestionario C4 ([2026_11_23-27/soluciones](2026_11_23-27/soluciones)) |
 | 30 nov | Semana del 30 de noviembre al 4 de diciembre, de repaso y examen parcial: qué se hace en cada sesión para terminar las actividades guiadas y repasar con el simulacro y el banco de preguntas ([2026_11_30-12_04/actividades](2026_11_30-12_04/actividades)) |
 | 30 nov | Banco de preguntas de práctica, en el mismo formato que el examen: [sin las respuestas](programacion/banco-preguntas.md) y [con las respuestas y su explicación](programacion/banco-preguntas-solucion.md) |
 | 29 nov | Repaso de numeración de la UD1, que entra en el examen final (F): el complemento a 2, la XOR como inversor controlado y la memoria que se direcciona con n bits ([repaso-julia/apuntes/repaso-numeracion.md](repaso-julia/apuntes/repaso-numeracion.md)) |
@@ -15,7 +16,6 @@ Materiales del módulo de **Sistemas informáticos (SI)**, con una carpeta por s
 | 24 nov | Simulacro del examen parcial (P1), con las respuestas debajo de cada pregunta ([programacion/simulacro-P1-SI.md](programacion/simulacro-P1-SI.md)) |
 | 23 nov | Soluciones del cuestionario C3 ([2026_11_16-20/soluciones](2026_11_16-20/soluciones)) |
 | 19 nov | Ampliación de la UD1: las tarjetas de red con una máquina virtual, qué MAC e IP muestran `ipconfig`, VirtualBox y Ubuntu ([apuntes](2026_11_16-20/apuntes/ampliacion-red-maquina-virtual.md)) |
-| 17 nov | Las **actividades guiadas (A)** se califican, una vez terminadas, por su **nivel de implementación y comprensión**: la mitad de la nota es cuánto funciona o se ha completado y la otra mitad, cuánto se sabe explicar, con 4 preguntas sobre el diseño y la arquitectura del proyecto ([rúbricas](programacion/1a-evaluacion.md#rúbricas)) |
 
 ## Fechas importantes
 
